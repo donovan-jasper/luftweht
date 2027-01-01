@@ -1,0 +1,9 @@
+
+Flags: * - Adjacencies learnt on non-active FHRP router
+
+IP ARP Table for context default
+Total number of entries: 3
+Address         Age       MAC Address     Interface       Flags
+10.1.1.1        00:10:11  0050.5687.1234  Vlan10
+10.1.1.2        00:00:05  INCOMPLETE      Vlan10
+10.1.1.3           -      0050.5687.1236  Vlan10          *

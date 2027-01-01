@@ -1,0 +1,5 @@
+user@router> show arp no-resolve
+MAC Address       Address         Interface     Flags
+00:11:22:33:44:55 10.2.0.1        ge-0/0/0.0    none
+00:11:22:33:44:66 10.2.0.2        irb.10 [ge-0/0/1.0] permanent
+Total entries: 2

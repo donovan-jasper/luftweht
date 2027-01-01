@@ -1,0 +1,4 @@
+Name	Type	Data	Timestamp
+(same as parent folder)	Start of Authority (SOA)	[12], dc01.corp.local.	static
+dc02	Host (A)	10.8.1.1	static
+2.1.8.10.in-addr.arpa	Pointer (PTR)	printer.corp.local.	static

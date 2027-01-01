@@ -1,0 +1,4 @@
+#TYPE Microsoft.Management.Infrastructure.CimInstance#DhcpServerv4Lease
+"IPAddress","ScopeId","AddressState","ClientId","ClientType","Description","HostName","LeaseExpiryTime"
+"10.5.0.20","10.5.0.0","Active","00-11-22-33-44-55","Dhcp","","PC01.corp.local","12/31/2026 10:00:00 AM"
+"10.5.0.21","10.5.0.0","InactiveReservation","00-11-22-33-44-66","Dhcp","","",""

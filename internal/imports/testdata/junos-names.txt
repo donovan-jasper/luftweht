@@ -1,0 +1,4 @@
+MAC Address       Address         Name                      Interface           Flags
+00:11:22:33:44:55 10.2.0.1        gw.corp.local             ge-0/0/0.0          none
+00:11:22:33:44:66 10.2.0.2        10.2.0.2                  ge-0/0/0.0          none
+Total entries: 2

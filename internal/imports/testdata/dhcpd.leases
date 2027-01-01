@@ -1,0 +1,21 @@
+# The format of this file is documented in the dhcpd.leases(5) manual page.
+authoring-byte-order little-endian;
+
+lease 10.3.0.5 {
+  starts 4 2026/12/30 10:00:00;
+  binding state active;
+  next binding state free;
+  hardware ethernet 00:11:22:33:44:99;
+  client-hostname "old";
+}
+lease 10.3.0.6 {
+  binding state free;
+  hardware ethernet 00:11:22:33:44:06;
+  uid "\001}{";
+}
+lease 10.3.0.5 {
+  starts 4 2026/12/31 10:00:00;
+  binding state active;
+  hardware ethernet 00:11:22:33:44:05;
+  client-hostname "laptop";
+}

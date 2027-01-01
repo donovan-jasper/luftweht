@@ -1,0 +1,55 @@
+# Go build artifacts
+/luftweht
+/luftweht-viewer
+/scanner
+/luftweht-discover
+/releases/
+*.exe
+
+# Scan output directories
+output/
+scan-results/
+results/
+
+# Database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.db.lock
+*.db.crt
+# The dashboard's private key is kept next to the database, whatever its name.
+*.key
+
+# Log files
+*.log
+
+# Scan data files
+*.ndjson
+
+# State files for resume
+*.state
+
+# Temporary scan files
+scan-*.log
+test-*.log
+cidr-*.log
+
+# System files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Backup files
+*.bak
+*.backup
+
+# Sensitive files
+*.ovpn
+node_modules/

@@ -1,0 +1,5 @@
+"DistinguishedName","DNSHostName","Enabled","IPv4Address","IPv6Address","Name","ObjectClass","OperatingSystem"
+"CN=PC05,CN=Computers,DC=corp,DC=local","PC05.corp.local","True","10.9.0.5","","PC05","computer","Windows 11 Pro"
+"CN=PC06,CN=Computers,DC=corp,DC=local","","False","10.9.0.6","","PC06","computer",""
+"CN=PC07,CN=Computers,DC=corp,DC=local","PC07.corp.local","True","","","PC07","computer",""
+"CN=PC05b,CN=Computers,DC=corp,DC=local","PC05.corp.local","True","","fd00::9","PC05","computer",""

@@ -1,0 +1,5 @@
+"ZoneName","HostName","RecordType","RecordData"
+"corp.local","dc01","A","10.8.0.1"
+"corp.local","dc01","AAAA","fd00::8"
+"corp.local","mail","CNAME","dc01.corp.local."
+"0.8.10.in-addr.arpa","9","PTR","web.corp.local."

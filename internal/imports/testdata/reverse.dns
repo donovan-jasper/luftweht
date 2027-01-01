@@ -1,0 +1,9 @@
+;
+;  Database file 0.7.10.in-addr.arpa.dns for 0.7.10.in-addr.arpa zone.
+;      Zone version:  12
+;
+@                       IN  SOA dc01.corp.local. hostmaster.corp.local. (
+                        		12 900 600 86400 3600 )
+@                       NS	dc01.corp.local.
+10   [AGE:3711231]	1200	PTR	dc01.corp.local.
+11                      PTR	fs01.corp.local.

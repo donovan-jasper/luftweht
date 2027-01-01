@@ -1,0 +1,15 @@
+; forward zone
+$ORIGIN corp.local.
+$TTL 3600
+@   IN SOA ns1.corp.local. admin.corp.local. (
+        2026123101 ; serial
+        3600 600 604800 300 )
+        IN NS ns1
+ns1     IN A 10.6.0.1
+www 300 IN A 10.6.0.10
+        A 10.6.0.11
+        IN 60 AAAA fd00::1
+alias   IN CNAME www
+txt     IN TXT "not; an ( record A 10.9.9.9"
+host.other.example. IN A 10.6.0.12
+@       IN A 10.6.0.13

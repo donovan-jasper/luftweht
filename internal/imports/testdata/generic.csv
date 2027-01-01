@@ -1,0 +1,5 @@
+Name,IP Address,MAC
+switch,10.10.0.1,00-11-22-33-44-55
+"=cmd|' /C calc'!A0",10.10.0.2,garbage
+,10.10.0.3,
+bad,999.1.1.1,

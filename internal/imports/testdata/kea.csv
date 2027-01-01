@@ -1,0 +1,4 @@
+address,hwaddr,client_id,valid_lifetime,expire,subnet_id,fqdn_fwd,fqdn_rev,hostname,state,user_context
+10.4.0.5,00:11:22:33:44:55,,3600,1798761600,1,0,0,alpha.corp.local.,0,
+10.4.0.6,00:11:22:33:44:66,,3600,1798761600,1,0,0,,0,
+10.4.0.5,00:11:22:33:44:55,,3600,1798765200,1,0,0,alpha.corp.local.,0,

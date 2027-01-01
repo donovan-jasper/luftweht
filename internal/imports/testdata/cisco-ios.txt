@@ -1,0 +1,5 @@
+Router#show ip arp
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  10.0.0.1                -   0011.2233.4455  ARPA   Vlan10
+Internet  10.0.0.2                0   Incomplete      ARPA
+Internet  10.0.0.3               12   0011.2233.4457  ARPA   GigabitEthernet0/1
